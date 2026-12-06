@@ -1,0 +1,6 @@
+# Provisional dependencies; verify against original notebooks.
+numpy
+pandas
+scikit-learn
+matplotlib
+jupyter
